@@ -22,9 +22,10 @@ React + TypeScript (Vite / Nginx)
 
 ## Quick Start with Docker Compose
 ```bash
+cp .env.example .env
 docker compose up --build
 ```
-- Frontend UI: `http://localhost:5173`
+- Frontend UI: `http://localhost:5174`
 - Backend API: `http://localhost:8080`
 - PostgreSQL: `localhost:5432` (`devflow` / `devflow_secret`)
 - Redis: `localhost:6379`
@@ -35,7 +36,7 @@ docker compose up --build
    cd backend
    mvn spring-boot:run
    ```
-2. **Start Frontend** (proxies `/api` and `/ws` to `:8080`):
+2. **Start Frontend** (`http://localhost:5174`, proxies `/api` and `/ws` to `:8080`):
    ```bash
    cd frontend
    npm install
