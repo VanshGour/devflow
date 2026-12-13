@@ -1,5 +1,7 @@
 # DevFlow — Engineering Project Management Platform
 
+[![DevFlow CI](https://github.com/VanshGour/devflow/actions/workflows/ci.yml/badge.svg)](https://github.com/VanshGour/devflow/actions/workflows/ci.yml)
+
 A real-time engineering project management platform (inspired by Linear / Jira) built with **Java 21+, Spring Boot 3.3, PostgreSQL, Redis, WebSockets (STOMP), React, TypeScript, Tailwind CSS, and Docker**.
 
 ## Standout Features
